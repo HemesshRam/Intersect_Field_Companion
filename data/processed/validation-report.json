@@ -1,0 +1,56 @@
+[
+  {
+    "filename": "bdms.csv",
+    "records": 12,
+    "columns": 5,
+    "duplicateCount": 0,
+    "duplicateExamples": [],
+    "emptyRequiredFields": {
+      "BDM Code": 0,
+      "Name": 0,
+      "Territory": 0
+    },
+    "status": "CHECK_PASSED"
+  },
+  {
+    "filename": "outlets.csv",
+    "records": 820,
+    "columns": 11,
+    "duplicateCount": 0,
+    "duplicateExamples": [],
+    "emptyRequiredFields": {
+      "Outlet Code": 0,
+      "Outlet Name": 9,
+      "Town": 0
+    },
+    "status": "CHECK_PASSED"
+  },
+  {
+    "filename": "billing-monthly.csv",
+    "records": 2142,
+    "columns": 4,
+    "duplicateCount": 0,
+    "duplicateExamples": [],
+    "emptyRequiredFields": {
+      "Outlet Code": 0,
+      "Month": 0,
+      "Units": 0,
+      "Value": 0
+    },
+    "status": "CHECK_PASSED"
+  },
+  {
+    "filename": "visit-log.csv",
+    "records": 5904,
+    "columns": 10,
+    "duplicateCount": 0,
+    "duplicateExamples": [],
+    "emptyRequiredFields": {
+      "Visit ID": 0,
+      "BDM Code": 0,
+      "Outlet Code": 0,
+      "Visit Date": 0
+    },
+    "status": "CHECK_PASSED"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "recordCounts": {
+    "bdms": 12,
+    "outlets": 820,
+    "billing": 2142,
+    "visits": 5904,
+    "total": 8878
+  },
+  "duplicateChecks": {
+    "bdmCodes": [],
+    "outletCodes": [],
+    "visitIds": [],
+    "outletMonthBillingKeys": []
+  },
+  "missingData": {
+    "outletNames": 9,
+    "outletNameExamples": [
+      "OA0060",
+      "OA0078",
+      "OA0246",
+      "OA0276",
+      "OA0277",
+      "OA0345",
+      "OA0375",
+      "OA0616",
+      "OA0784"
+    ]
+  },
+  "foreignKeyChecks": {
+    "billingUnknownOutlets": 0,
+    "billingUnknownOutletExamples": [],
+    "visitsUnknownBdms": 0,
+    "visitsUnknownBdmExamples": [],
+    "visitsUnknownOutlets": 0,
+    "visitsUnknownOutletExamples": []
+  },
+  "dateAndBillingChecks": {
+    "invalidVisitDates": 0,
+    "invalidVisitDateExamples": [],
+    "invalidBillingMonths": 0,
+    "invalidBillingMonthExamples": [],
+    "invalidBillingNumbers": 0,
+    "invalidBillingNumberExamples": []
+  },
+  "coordinateChecks": {
+    "invalidCoordinates": 0,
+    "invalidCoordinateExamples": [],
+    "incompleteCoordinates": 0,
+    "incompleteCoordinateExamples": []
+  }
+}

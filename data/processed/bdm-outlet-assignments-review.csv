@@ -1,0 +1,821 @@
+outlet_code,outlet_name,territory_name,bdm_code,bdm_name,outlet_status,is_active,assignment_status,data_quality_flags
+OA0001,Bharath Traders,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0002,Sakthi Telecom,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0003,Anandha Enterprises,Chennai,BDM001,Sundar R,ACTIVE,true,PROPOSED_REVIEW,
+OA0004,Bharath Digital,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,
+OA0005,Meenakshi Agencies,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0006,Bharath Telecom,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0007,Modern Communications,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0008,Sri Krishna Communications,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0009,Jeyam Enterprises,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0010,City Infotech,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0011,Universal Electronics,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0012,Ram Enterprises,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0013,Ganesh Digital,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0014,Ganesh Cellpoint,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0015,Saravana Gadgets,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0016,Universal Infotech,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0017,Mobile World Infotech,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0018,Amman Agencies,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0019,Poorvika Gadgets,Tirupur,BDM004,Ashok Kumar,Dormant,true,PROPOSED_REVIEW,
+OA0020,Jeyam Agencies,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0021,Ram Cellpoint,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0022,Chennai Silks Mobiles,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0023,Thangam Traders,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0024,Amman Electronics,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0025,Sangeetha Agencies,Tirupur,BDM004,Ashok Kumar,dormant,true,PROPOSED_REVIEW,
+OA0026,Meenakshi Infotech,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0027,Universal Cellpoint,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0028,Anandha Enterprises,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0029,Lakshmi Traders,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0030,Big C Mobile,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,
+OA0031,City Mobile,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0032,Modern Cellpoint,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0033,Sri Balaji Mobile,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0034,Poorvika Digital,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0035,Selvam Electronics,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0036,Jeyam Digital,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0037,Karpagam Infotech,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,
+OA0038,Royal Communications,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0039,Big C Electronics,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0040,Modern Mobile,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0041,Poorvika Infotech,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,
+OA0042,Anandha Mobiles,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0043,Jeyam Electronics,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0044,Muthu Mobiles,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0045,Amman Agencies,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0046,Selvam Infotech,Salem,BDM012,Yuvaraj S,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0047,Sakthi Infotech,Thanjavur,BDM006,Jegan R,Inactive,true,PROPOSED_REVIEW,
+OA0048,Thangam Communications,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0049,Anandha Infotech,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0050,Big C Electronics,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0051,Muthu Cellpoint,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0052,Kumaran Agencies,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0053,Big C Agencies,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0054,Lakshmi Gadgets,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0055,Saravana Digital,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0056,City Communications,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0057,Vinayaga Agencies,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0058,New Star Telecom,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,
+OA0059,Selvam Cellpoint,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0060,,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0061,Sri Balaji Communications,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,
+OA0062,Jeyam Telecom,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0063,Amman Mobile,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,
+OA0064,Sakthi Cellpoint,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0065,Anandha Traders,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0066,Universal Traders,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0067,Galaxy Traders,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0068,Saravana Mobile,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0069,Mobile World Infotech,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0070,Big C Digital,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0071,Lakshmi Mobile,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0072,Meenakshi Enterprises,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0073,Universal Communications,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0074,Poorvika Cellpoint,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0075,Ram Electronics,Tirupur,BDM004,Ashok Kumar,Dormant,true,PROPOSED_REVIEW,
+OA0076,Royal Agencies,Tirunelveli,BDM010,Praveen K,Inactive,true,PROPOSED_REVIEW,
+OA0077,City Enterprises,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0078,,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0079,Vasanth Electronics,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0080,Chennai Silks Enterprises,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,MISSING_PHONE;MISSING_COORDINATES
+OA0081,Devi Communications,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0082,Royal Electronics,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0083,Amman Digital,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,
+OA0084,Galaxy Mobile,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0085,Prime Enterprises,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0086,New Star Gadgets,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0087,Galaxy Mobile,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0088,Saravana Telecom,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0089,iStore Enterprises,Thanjavur,BDM006,Jegan R,dormant,true,PROPOSED_REVIEW,
+OA0090,Devi Traders,Tirunelveli,BDM010,Praveen K,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0091,Bharath Mobile,Thanjavur,BDM006,Jegan R,Hold,true,PROPOSED_REVIEW,
+OA0092,Poorvika Enterprises,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0093,Vinayaga Cellpoint,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0094,Vinayaga Mobiles,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0095,iStore Traders,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0096,New Star Traders,Tirunelveli,BDM010,Praveen K,ACTIVE,true,PROPOSED_REVIEW,
+OA0097,Saravana Traders,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0098,Vasanth Enterprises,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0099,Selvam Agencies,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0100,Ram Agencies,Tirunelveli,BDM010,Praveen K,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0101,Lakshmi Cellpoint,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0102,Thangam Enterprises,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,MISSING_PHONE;MISSING_COORDINATES
+OA0103,New Star Enterprises,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,
+OA0104,Galaxy Telecom,Salem,BDM012,Yuvaraj S,ACTIVE,true,PROPOSED_REVIEW,
+OA0105,Chennai Silks Agencies,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0106,Sri Krishna Mobile,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0107,Sri Krishna Traders,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,
+OA0108,Anandha Mobiles,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0109,Bharath Infotech,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0110,Modern Traders,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0111,City Infotech,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0112,Karpagam Infotech,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0113,Sakthi Infotech,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0114,Selvam Electronics,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_PHONE
+OA0115,Bharath Electronics,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0116,Chennai Silks Communications,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0117,Anandha Enterprises,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0118,Selvam Mobile,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0119,City Communications,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0120,City Gadgets,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0121,Devi Digital,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0122,Big C Digital,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,
+OA0123,Muthu Mobiles,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0124,Vasanth Electronics,Thanjavur,BDM006,Jegan R,active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0125,Devi Communications,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0126,iStore Electronics,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0127,Sangeetha Agencies,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0128,Prime Infotech,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,
+OA0129,Vasanth Traders,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0130,iStore Electronics,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0131,Thangam Digital,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,
+OA0132,Big C Agencies,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0133,Devi Electronics,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0134,Jeyam Enterprises,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0135,Selvam Mobiles,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0136,Thangam Mobile,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0137,Vasanth Enterprises,Tirupur,BDM004,Ashok Kumar,dormant,true,PROPOSED_REVIEW,
+OA0138,Prime Electronics,Chennai,BDM001,Sundar R,ACTIVE,true,PROPOSED_REVIEW,
+OA0139,Galaxy Infotech,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0140,Thangam Mobile,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0141,Muthu Electronics,Chennai,BDM001,Sundar R,ACTIVE,true,PROPOSED_REVIEW,
+OA0142,Bharath Agencies,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0143,Chennai Silks Communications,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0144,Modern Telecom,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0145,Ganesh Agencies,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0146,Kumaran Telecom,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0147,Jeyam Enterprises,Madurai,BDM002,Prakash M,active,true,PROPOSED_REVIEW,
+OA0148,Ganesh Communications,Trichy,BDM009,Gowtham S,active,true,PROPOSED_REVIEW,
+OA0149,New Star Telecom,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0150,Universal Communications,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0151,Chennai Silks Communications,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0152,Meenakshi Gadgets,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0153,Galaxy Infotech,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0154,Karpagam Enterprises,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0155,Sakthi Electronics,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0156,Sakthi Mobiles,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,
+OA0157,Vasanth Gadgets,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0158,Ganesh Electronics,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0159,Meenakshi Mobiles,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0160,Jeyam Electronics,Madurai,BDM002,Prakash M,active,true,PROPOSED_REVIEW,
+OA0161,New Star Infotech,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0162,Ram Mobile,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0163,Sri Krishna Communications,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0164,Ganesh Electronics,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0165,Chennai Silks Cellpoint,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0166,Big C Infotech,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0167,Meenakshi Telecom,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0168,Jeyam Traders,Tirupur,BDM004,Ashok Kumar,Dormant,true,PROPOSED_REVIEW,
+OA0169,Meenakshi Traders,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0170,Saravana Enterprises,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0171,Kumaran Traders,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0172,iStore Electronics,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0173,Bharath Mobile,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,
+OA0174,Universal Enterprises,Tirupur,BDM004,Ashok Kumar,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0175,Lakshmi Communications,Trichy,BDM009,Gowtham S,Inactive,true,PROPOSED_REVIEW,
+OA0176,Sri Krishna Cellpoint,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0177,Thangam Mobiles,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0178,Prime Communications,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0179,Ram Agencies,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,
+OA0180,Vinayaga Telecom,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0181,Mobile World Telecom,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0182,Devi Telecom,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0183,Anandha Communications,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0184,Big C Agencies,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0185,New Star Cellpoint,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0186,Ram Communications,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0187,Sakthi Electronics,Trichy,BDM009,Gowtham S,active,true,PROPOSED_REVIEW,
+OA0188,Muthu Cellpoint,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0189,Muthu Cellpoint,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0190,Sangeetha Agencies,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0191,Devi Mobile,Erode,BDM011,Ilango M,ACTIVE,true,PROPOSED_REVIEW,
+OA0192,Vinayaga Traders,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0193,Ganesh Infotech,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0194,Karpagam Traders,Madurai,BDM002,Prakash M,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0195,Prime Cellpoint,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0196,Universal Gadgets,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0197,Prime Digital,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0198,Devi Mobile,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0199,Muthu Enterprises,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,
+OA0200,Devi Gadgets,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,
+OA0201,Sakthi Mobile,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0202,Karpagam Communications,Tirupur,BDM004,Ashok Kumar,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0203,Karpagam Traders,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0204,Sangeetha Mobiles,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0205,Royal Mobiles,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0206,City Digital,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0207,Muthu Telecom,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0208,Universal Mobile,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,
+OA0209,Anandha Traders,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,
+OA0210,Mobile World Enterprises,Tirunelveli,BDM010,Praveen K,dormant,true,PROPOSED_REVIEW,
+OA0211,Poorvika Gadgets,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0212,Sangeetha Agencies,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0213,Prime Electronics,Tirunelveli,BDM010,Praveen K,ACTIVE,true,PROPOSED_REVIEW,
+OA0214,Sri Krishna Telecom,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0215,Sri Krishna Electronics,Madurai,BDM002,Prakash M,ACTIVE,true,PROPOSED_REVIEW,
+OA0216,iStore Gadgets,Chennai,BDM001,Sundar R,active,true,PROPOSED_REVIEW,
+OA0217,Devi Electronics,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0218,Meenakshi Communications,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0219,Vinayaga Communications,Tirunelveli,BDM010,Praveen K,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0220,Chennai Silks Enterprises,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0221,Thangam Mobile,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0222,Karpagam Cellpoint,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0223,Mobile World Traders,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0224,Selvam Electronics,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0225,Karpagam Cellpoint,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0226,Poorvika Gadgets,Salem,BDM012,Yuvaraj S,Hold,true,PROPOSED_REVIEW,
+OA0227,Devi Cellpoint,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0228,Amman Agencies,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0229,Sri Krishna Digital,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0230,Ram Digital,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0231,Lakshmi Gadgets,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0232,Meenakshi Electronics,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0233,Galaxy Agencies,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0234,Big C Infotech,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0235,Muthu Gadgets,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0236,Galaxy Mobiles,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0237,Jeyam Traders,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0238,Vinayaga Electronics,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,
+OA0239,Selvam Traders,Tirupur,BDM004,Ashok Kumar,Inactive,true,PROPOSED_REVIEW,
+OA0240,Sangeetha Mobile,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0241,Muthu Digital,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,
+OA0242,Mobile World Electronics,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0243,Jeyam Digital,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0244,Sri Balaji Mobile,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0245,Karpagam Infotech,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0246,,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME;MISSING_COORDINATES
+OA0247,iStore Infotech,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0248,Big C Telecom,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0249,Lakshmi Mobile,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0250,Ram Enterprises,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0251,Thangam Infotech,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0252,Saravana Gadgets,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0253,Amman Gadgets,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0254,Vinayaga Infotech,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,
+OA0255,Selvam Gadgets,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0256,Muthu Gadgets,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0257,Vinayaga Mobiles,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,
+OA0258,Sangeetha Electronics,Vellore,BDM005,Dhanush P,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0259,Karpagam Mobiles,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0260,iStore Telecom,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0261,City Mobile,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0262,Muthu Enterprises,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0263,Meenakshi Cellpoint,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0264,Thangam Enterprises,Tirupur,BDM004,Ashok Kumar,Hold,true,PROPOSED_REVIEW,
+OA0265,Chennai Silks Cellpoint,Tirunelveli,BDM010,Praveen K,Inactive,true,PROPOSED_REVIEW,
+OA0266,Anandha Cellpoint,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0267,Vasanth Communications,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_PHONE
+OA0268,Devi Mobiles,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0269,Amman Cellpoint,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0270,Lakshmi Cellpoint,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,
+OA0271,Amman Telecom,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,
+OA0272,Amman Telecom,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0273,Royal Enterprises,Thanjavur,BDM006,Jegan R,Dormant,true,PROPOSED_REVIEW,
+OA0274,Muthu Electronics,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0275,Poorvika Electronics,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0276,,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0277,,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0278,Big C Mobiles,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,
+OA0279,Sangeetha Communications,Tirupur,BDM004,Ashok Kumar,Dormant,true,PROPOSED_REVIEW,
+OA0280,Poorvika Cellpoint,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0281,iStore Communications,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,MISSING_PHONE;MISSING_COORDINATES
+OA0282,Big C Mobile,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0283,Modern Mobile,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0284,Anandha Digital,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0285,Sakthi Mobiles,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,
+OA0286,Poorvika Telecom,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0287,Royal Mobile,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0288,Modern Telecom,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0289,Meenakshi Agencies,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0290,iStore Communications,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0291,Big C Mobiles,Trichy,BDM009,Gowtham S,Inactive,true,PROPOSED_REVIEW,
+OA0292,Saravana Digital,Tirupur,BDM004,Ashok Kumar,Inactive,true,PROPOSED_REVIEW,
+OA0293,Mobile World Gadgets,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0294,Sri Balaji Infotech,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0295,Sakthi Communications,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0296,Galaxy Gadgets,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,
+OA0297,New Star Mobiles,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,
+OA0298,Sri Krishna Electronics,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0299,Vinayaga Gadgets,Thanjavur,BDM006,Jegan R,Hold,true,PROPOSED_REVIEW,
+OA0300,Sri Krishna Gadgets,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0301,Amman Enterprises,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0302,Saravana Telecom,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0303,Sangeetha Enterprises,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,
+OA0304,Chennai Silks Enterprises,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0305,iStore Telecom,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0306,City Telecom,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_PHONE
+OA0307,Ram Infotech,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0308,Prime Cellpoint,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0309,Ganesh Cellpoint,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0310,Devi Digital,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0311,Mobile World Traders,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0312,Meenakshi Traders,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0313,Chennai Silks Digital,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0314,Muthu Enterprises,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0315,Ganesh Enterprises,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0316,Saravana Cellpoint,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0317,Jeyam Digital,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0318,Ram Gadgets,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0319,Sri Krishna Mobile,Salem,BDM012,Yuvaraj S,Hold,true,PROPOSED_REVIEW,
+OA0320,Modern Gadgets,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0321,Vasanth Enterprises,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0322,Saravana Enterprises,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0323,Vinayaga Traders,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0324,Sri Balaji Traders,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0325,Meenakshi Telecom,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0326,Selvam Communications,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,
+OA0327,Prime Digital,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0328,New Star Telecom,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0329,Sangeetha Digital,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0330,Chennai Silks Infotech,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0331,Kumaran Electronics,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0332,Sri Krishna Gadgets,Thanjavur,BDM006,Jegan R,active,true,PROPOSED_REVIEW,
+OA0333,City Communications,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,
+OA0334,Bharath Electronics,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0335,Amman Communications,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,
+OA0336,Sri Balaji Traders,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0337,Ram Gadgets,Dindigul,BDM007,Mohan Raj,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0338,Universal Communications,Trichy,BDM009,Gowtham S,Inactive,true,PROPOSED_REVIEW,
+OA0339,Ram Infotech,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0340,Devi Agencies,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0341,Prime Electronics,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0342,Selvam Telecom,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0343,Galaxy Infotech,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0344,Galaxy Electronics,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0345,,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0346,Amman Communications,Tirupur,BDM004,Ashok Kumar,Inactive,true,PROPOSED_REVIEW,
+OA0347,Thangam Mobiles,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0348,Poorvika Mobile,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0349,iStore Enterprises,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0350,Big C Communications,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0351,Devi Infotech,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0352,Chennai Silks Mobiles,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,
+OA0353,New Star Agencies,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0354,Universal Cellpoint,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0355,Muthu Digital,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0356,Ganesh Agencies,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0357,Universal Mobile,Tirupur,BDM004,Ashok Kumar,dormant,true,PROPOSED_REVIEW,
+OA0358,Royal Enterprises,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,
+OA0359,Amman Mobiles,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0360,Lakshmi Communications,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0361,Universal Mobile,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0362,Big C Telecom,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0363,Saravana Mobiles,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,
+OA0364,Galaxy Electronics,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,
+OA0365,Meenakshi Telecom,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0366,Jeyam Agencies,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0367,Devi Gadgets,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0368,Anandha Telecom,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0369,Universal Mobiles,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0370,Muthu Electronics,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0371,Amman Traders,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0372,Universal Communications,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0373,Sri Balaji Mobiles,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0374,Karpagam Telecom,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0375,,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0376,Selvam Agencies,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0377,New Star Mobiles,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0378,Universal Telecom,Madurai,BDM002,Prakash M,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0379,iStore Communications,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0380,Modern Traders,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0381,Galaxy Mobile,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0382,iStore Traders,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0383,Bharath Mobile,Tirunelveli,BDM010,Praveen K,dormant,true,PROPOSED_REVIEW,
+OA0384,Bharath Mobile,Thanjavur,BDM006,Jegan R,dormant,true,PROPOSED_REVIEW,
+OA0385,Ganesh Mobile,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0386,Prime Mobiles,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0387,Ganesh Electronics,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0388,Galaxy Telecom,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0389,Lakshmi Enterprises,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0390,Vasanth Enterprises,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,
+OA0391,Vasanth Communications,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0392,Karpagam Communications,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0393,Sangeetha Electronics,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0394,Prime Mobile,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0395,Thangam Infotech,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0396,Saravana Agencies,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0397,Vasanth Traders,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0398,Chennai Silks Mobile,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0399,Muthu Electronics,Coimbatore,BDM008,Sathya N,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0400,Sri Balaji Traders,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0401,Sakthi Traders,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,
+OA0402,Kumaran Digital,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0403,Mobile World Digital,Tirupur,BDM004,Ashok Kumar,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0404,Saravana Gadgets,Tirunelveli,BDM010,Praveen K,ACTIVE,true,PROPOSED_REVIEW,
+OA0405,Galaxy Digital,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0406,Saravana Communications,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0407,Meenakshi Enterprises,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0408,Galaxy Infotech,Chennai,BDM001,Sundar R,ACTIVE,true,PROPOSED_REVIEW,
+OA0409,Amman Mobile,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0410,Amman Telecom,Tirunelveli,BDM010,Praveen K,dormant,true,PROPOSED_REVIEW,
+OA0411,Lakshmi Digital,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0412,Big C Enterprises,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,
+OA0413,Big C Digital,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0414,iStore Agencies,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,
+OA0415,Jeyam Electronics,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0416,Devi Agencies,Karur,BDM003,Vetri S,active,true,PROPOSED_REVIEW,
+OA0417,Muthu Enterprises,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0418,Prime Digital,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0419,New Star Telecom,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0420,Saravana Mobile,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0421,Meenakshi Enterprises,Chennai,BDM001,Sundar R,active,true,PROPOSED_REVIEW,
+OA0422,Anandha Agencies,Madurai,BDM002,Prakash M,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0423,Bharath Electronics,Thanjavur,BDM006,Jegan R,Dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0424,Sri Krishna Cellpoint,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0425,Ram Gadgets,Trichy,BDM009,Gowtham S,active,true,PROPOSED_REVIEW,
+OA0426,Modern Digital,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,
+OA0427,Vinayaga Mobile,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0428,Ganesh Communications,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0429,Sri Balaji Telecom,Thanjavur,BDM006,Jegan R,dormant,true,PROPOSED_REVIEW,
+OA0430,Amman Digital,Karur,BDM003,Vetri S,active,true,PROPOSED_REVIEW,
+OA0431,Amman Communications,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0432,Ram Electronics,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0433,Vinayaga Cellpoint,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0434,Galaxy Agencies,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0435,Muthu Mobile,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0436,Vinayaga Agencies,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0437,Thangam Mobile,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,
+OA0438,Galaxy Electronics,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0439,Sakthi Enterprises,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0440,Vasanth Telecom,Thanjavur,BDM006,Jegan R,dormant,true,PROPOSED_REVIEW,
+OA0441,Bharath Enterprises,Dindigul,BDM007,Mohan Raj,dormant,true,PROPOSED_REVIEW,
+OA0442,Big C Telecom,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,
+OA0443,Lakshmi Electronics,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0444,Meenakshi Mobile,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0445,Amman Gadgets,Thanjavur,BDM006,Jegan R,Hold,true,PROPOSED_REVIEW,
+OA0446,Galaxy Telecom,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0447,Devi Enterprises,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0448,Devi Enterprises,Thanjavur,BDM006,Jegan R,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0449,Muthu Mobile,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0450,Sangeetha Enterprises,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0451,Kumaran Mobiles,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0452,Sri Balaji Enterprises,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0453,Sri Krishna Digital,Thanjavur,BDM006,Jegan R,active,true,PROPOSED_REVIEW,
+OA0454,Muthu Electronics,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,
+OA0455,Ram Mobiles,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,
+OA0456,Lakshmi Digital,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0457,Jeyam Traders,Madurai,BDM002,Prakash M,Hold,true,PROPOSED_REVIEW,
+OA0458,Saravana Agencies,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0459,Amman Mobiles,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0460,Big C Electronics,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0461,Chennai Silks Traders,Salem,BDM012,Yuvaraj S,ACTIVE,true,PROPOSED_REVIEW,
+OA0462,Royal Digital,Salem,BDM012,Yuvaraj S,ACTIVE,true,PROPOSED_REVIEW,
+OA0463,Royal Cellpoint,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0464,Saravana Mobiles,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0465,Vasanth Electronics,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0466,Vinayaga Communications,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0467,Devi Enterprises,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,
+OA0468,Ram Enterprises,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0469,Sri Balaji Infotech,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0470,Sangeetha Mobiles,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,
+OA0471,Amman Cellpoint,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0472,Big C Gadgets,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0473,Ganesh Cellpoint,Tirupur,BDM004,Ashok Kumar,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0474,Mobile World Electronics,Madurai,BDM002,Prakash M,Inactive,true,PROPOSED_REVIEW,
+OA0475,Ganesh Infotech,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0476,Anandha Telecom,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0477,Mobile World Cellpoint,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0478,Big C Mobile,Tirupur,BDM004,Ashok Kumar,Hold,true,PROPOSED_REVIEW,
+OA0479,Vasanth Cellpoint,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0480,Mobile World Digital,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0481,Muthu Traders,Chennai,BDM001,Sundar R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0482,New Star Digital,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0483,Ram Gadgets,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0484,Sangeetha Gadgets,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,
+OA0485,Ram Traders,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0486,Jeyam Infotech,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,
+OA0487,Sri Krishna Enterprises,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,
+OA0488,Karpagam Gadgets,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0489,Anandha Telecom,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,
+OA0490,Amman Mobiles,Tirupur,BDM004,Ashok Kumar,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0491,Royal Communications,Tirunelveli,BDM010,Praveen K,ACTIVE,true,PROPOSED_REVIEW,
+OA0492,Muthu Agencies,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0493,Bharath Traders,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0494,New Star Telecom,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0495,iStore Gadgets,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0496,Saravana Communications,Tirunelveli,BDM010,Praveen K,Inactive,true,PROPOSED_REVIEW,
+OA0497,New Star Mobile,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0498,Sangeetha Cellpoint,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0499,Selvam Digital,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0500,Karpagam Infotech,Madurai,BDM002,Prakash M,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0501,Big C Cellpoint,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0502,Lakshmi Gadgets,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,
+OA0503,Sri Balaji Infotech,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0504,Karpagam Traders,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,
+OA0505,Meenakshi Mobiles,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0506,Galaxy Cellpoint,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0507,Galaxy Traders,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0508,Saravana Mobile,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,
+OA0509,Saravana Digital,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0510,Prime Cellpoint,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0511,Thangam Telecom,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0512,Universal Mobiles,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0513,Devi Telecom,Thanjavur,BDM006,Jegan R,Dormant,true,PROPOSED_REVIEW,
+OA0514,Jeyam Digital,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0515,New Star Infotech,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0516,Meenakshi Agencies,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0517,Sri Balaji Gadgets,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0518,Thangam Mobile,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0519,Sakthi Cellpoint,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0520,Sangeetha Agencies,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0521,Meenakshi Mobile,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0522,Galaxy Telecom,Salem,BDM012,Yuvaraj S,ACTIVE,true,PROPOSED_REVIEW,
+OA0523,Mobile World Mobiles,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0524,Vasanth Electronics,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0525,Meenakshi Electronics,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0526,Galaxy Cellpoint,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0527,Devi Mobile,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0528,Mobile World Infotech,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0529,iStore Enterprises,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0530,Selvam Agencies,Trichy,BDM009,Gowtham S,active,true,PROPOSED_REVIEW,
+OA0531,Prime Cellpoint,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0532,City Communications,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0533,Universal Mobile,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0534,Royal Traders,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0535,Ram Traders,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0536,Bharath Traders,Thanjavur,BDM006,Jegan R,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0537,Selvam Digital,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0538,Royal Infotech,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0539,Ram Infotech,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0540,Karpagam Mobile,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0541,Chennai Silks Mobiles,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0542,Kumaran Traders,Thanjavur,BDM006,Jegan R,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0543,Poorvika Agencies,Vellore,BDM005,Dhanush P,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0544,Sri Balaji Telecom,Erode,BDM011,Ilango M,ACTIVE,true,PROPOSED_REVIEW,
+OA0545,Vasanth Agencies,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0546,Ganesh Agencies,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0547,Vinayaga Gadgets,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0548,Lakshmi Gadgets,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0549,Royal Gadgets,Dindigul,BDM007,Mohan Raj,dormant,true,PROPOSED_REVIEW,
+OA0550,Galaxy Mobile,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0551,Meenakshi Enterprises,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0552,Poorvika Mobile,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0553,Anandha Agencies,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0554,Modern Digital,Vellore,BDM005,Dhanush P,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0555,Big C Infotech,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0556,Amman Traders,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,
+OA0557,Modern Mobiles,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0558,Mobile World Agencies,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0559,Karpagam Cellpoint,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0560,Sri Krishna Communications,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0561,Muthu Cellpoint,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,
+OA0562,Big C Gadgets,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0563,Anandha Traders,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0564,Sakthi Mobile,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0565,Ram Traders,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0566,Ganesh Gadgets,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0567,City Gadgets,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0568,Vinayaga Mobiles,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0569,Bharath Gadgets,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0570,New Star Infotech,Chennai,BDM001,Sundar R,ACTIVE,true,PROPOSED_REVIEW,
+OA0571,Amman Telecom,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0572,Galaxy Traders,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0573,Muthu Communications,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0574,Amman Digital,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0575,Ganesh Gadgets,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0576,Lakshmi Digital,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0577,Saravana Digital,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0578,Sri Krishna Cellpoint,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0579,Saravana Telecom,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0580,iStore Mobiles,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0581,Mobile World Telecom,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0582,Vasanth Digital,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0583,Anandha Mobile,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,
+OA0584,iStore Electronics,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0585,Meenakshi Cellpoint,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0586,Lakshmi Infotech,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0587,Big C Communications,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0588,Sri Balaji Electronics,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,
+OA0589,Sakthi Electronics,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0590,Selvam Electronics,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0591,City Traders,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,
+OA0592,iStore Electronics,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0593,New Star Digital,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,
+OA0594,Sangeetha Cellpoint,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0595,Sangeetha Cellpoint,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0596,Saravana Mobile,Trichy,BDM009,Gowtham S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0597,Selvam Electronics,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0598,Devi Gadgets,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0599,Saravana Cellpoint,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0600,Muthu Gadgets,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0601,Prime Agencies,Karur,BDM003,Vetri S,active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0602,Sangeetha Electronics,Tirunelveli,BDM010,Praveen K,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0603,Amman Enterprises,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0604,Meenakshi Enterprises,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0605,Sri Krishna Infotech,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0606,Big C Electronics,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0607,Jeyam Digital,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0608,Devi Gadgets,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,
+OA0609,Kumaran Infotech,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0610,Vasanth Gadgets,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0611,Royal Traders,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0612,Sri Balaji Infotech,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0613,Devi Infotech,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0614,Sri Balaji Traders,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,
+OA0615,Selvam Electronics,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,
+OA0616,,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME;MISSING_COORDINATES
+OA0617,Bharath Agencies,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0618,City Telecom,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0619,Muthu Infotech,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,
+OA0620,Ganesh Infotech,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0621,Mobile World Enterprises,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0622,Ganesh Enterprises,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0623,Sakthi Traders,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0624,Saravana Enterprises,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0625,Karpagam Agencies,Dindigul,BDM007,Mohan Raj,dormant,true,PROPOSED_REVIEW,
+OA0626,Galaxy Cellpoint,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0627,Jeyam Digital,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0628,Selvam Infotech,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0629,Big C Traders,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0630,Anandha Telecom,Erode,BDM011,Ilango M,ACTIVE,true,PROPOSED_REVIEW,
+OA0631,Chennai Silks Gadgets,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0632,Prime Electronics,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0633,Chennai Silks Cellpoint,Tirunelveli,BDM010,Praveen K,Inactive,true,PROPOSED_REVIEW,
+OA0634,Poorvika Cellpoint,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0635,Kumaran Gadgets,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0636,Poorvika Electronics,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0637,Vinayaga Enterprises,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0638,Royal Enterprises,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0639,Mobile World Gadgets,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0640,Chennai Silks Agencies,Chennai,BDM001,Sundar R,active,true,PROPOSED_REVIEW,
+OA0641,Bharath Enterprises,Thanjavur,BDM006,Jegan R,active,true,PROPOSED_REVIEW,
+OA0642,Anandha Telecom,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0643,Sri Krishna Communications,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,
+OA0644,Karpagam Enterprises,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0645,Karpagam Telecom,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,
+OA0646,Vinayaga Cellpoint,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0647,Devi Infotech,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0648,Vinayaga Digital,Thanjavur,BDM006,Jegan R,active,true,PROPOSED_REVIEW,
+OA0649,Prime Mobile,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0650,Vinayaga Electronics,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0651,iStore Digital,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,
+OA0652,Modern Infotech,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0653,City Communications,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,
+OA0654,Anandha Mobiles,Vellore,BDM005,Dhanush P,dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0655,Muthu Communications,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0656,Ram Cellpoint,Trichy,BDM009,Gowtham S,Inactive,true,PROPOSED_REVIEW,
+OA0657,City Cellpoint,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0658,Thangam Traders,Thanjavur,BDM006,Jegan R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0659,Thangam Cellpoint,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0660,Universal Mobile,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0661,Devi Cellpoint,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0662,Vinayaga Mobile,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0663,New Star Agencies,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0664,New Star Traders,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS;MISSING_COORDINATES
+OA0665,Muthu Enterprises,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0666,Anandha Gadgets,Erode,BDM011,Ilango M,Inactive,true,PROPOSED_REVIEW,
+OA0667,Bharath Communications,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0668,Bharath Mobiles,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0669,Bharath Enterprises,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0670,Jeyam Digital,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0671,Vasanth Traders,Erode,BDM011,Ilango M,ACTIVE,true,PROPOSED_REVIEW,
+OA0672,Saravana Cellpoint,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0673,Karpagam Cellpoint,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0674,Thangam Enterprises,Tirupur,BDM004,Ashok Kumar,dormant,true,PROPOSED_REVIEW,
+OA0675,Jeyam Enterprises,Madurai,BDM002,Prakash M,Hold,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0676,Prime Cellpoint,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0677,Chennai Silks Electronics,Madurai,BDM002,Prakash M,Hold,true,PROPOSED_REVIEW,
+OA0678,Kumaran Electronics,Karur,BDM003,Vetri S,Dormant,true,PROPOSED_REVIEW,
+OA0679,Vasanth Gadgets,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0680,Karpagam Mobiles,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,
+OA0681,Lakshmi Agencies,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0682,Thangam Cellpoint,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0683,Lakshmi Telecom,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0684,City Digital,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0685,Selvam Gadgets,Tirupur,BDM004,Ashok Kumar,Inactive,true,PROPOSED_REVIEW,
+OA0686,Royal Electronics,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0687,Bharath Communications,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,
+OA0688,Sri Krishna Mobiles,Vellore,BDM005,Dhanush P,active,true,PROPOSED_REVIEW,
+OA0689,Ram Communications,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0690,Sangeetha Mobiles,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0691,Royal Traders,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0692,Sri Balaji Infotech,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0693,Poorvika Agencies,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0694,Devi Mobile,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0695,Ram Cellpoint,Madurai,BDM002,Prakash M,Inactive,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0696,Sakthi Cellpoint,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0697,Modern Cellpoint,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0698,Sri Balaji Gadgets,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0699,Universal Communications,Trichy,BDM009,Gowtham S,ACTIVE,true,PROPOSED_REVIEW,
+OA0700,Lakshmi Electronics,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0701,City Infotech,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,
+OA0702,Sakthi Infotech,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0703,Thangam Telecom,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,
+OA0704,Royal Infotech,Vellore,BDM005,Dhanush P,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0705,Bharath Agencies,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0706,iStore Infotech,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0707,iStore Enterprises,Madurai,BDM002,Prakash M,dormant,true,PROPOSED_REVIEW,
+OA0708,Vinayaga Cellpoint,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0709,New Star Mobile,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0710,Karpagam Agencies,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,
+OA0711,Devi Electronics,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0712,Devi Gadgets,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0713,Ganesh Traders,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,
+OA0714,Karpagam Digital,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0715,Kumaran Electronics,Thanjavur,BDM006,Jegan R,Active,true,PROPOSED_REVIEW,
+OA0716,Anandha Communications,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0717,Poorvika Traders,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0718,Vinayaga Infotech,Trichy,BDM009,Gowtham S,Active,true,PROPOSED_REVIEW,
+OA0719,Sakthi Infotech,Madurai,BDM002,Prakash M,ACTIVE,true,PROPOSED_REVIEW,
+OA0720,Sangeetha Traders,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0721,Devi Agencies,Erode,BDM011,Ilango M,Hold,true,PROPOSED_REVIEW,
+OA0722,Bharath Enterprises,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0723,Lakshmi Communications,Karur,BDM003,Vetri S,active,true,PROPOSED_REVIEW,
+OA0724,New Star Communications,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0725,Lakshmi Communications,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0726,Sri Balaji Traders,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,
+OA0727,Royal Electronics,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0728,Thangam Telecom,Madurai,BDM002,Prakash M,active,true,PROPOSED_REVIEW,
+OA0729,Amman Gadgets,Salem,BDM012,Yuvaraj S,ACTIVE,true,PROPOSED_REVIEW,
+OA0730,Saravana Communications,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0731,Mobile World Gadgets,Karur,BDM003,Vetri S,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0732,Selvam Agencies,Tirupur,BDM004,Ashok Kumar,active,true,PROPOSED_REVIEW,
+OA0733,New Star Mobile,Salem,BDM012,Yuvaraj S,active,true,PROPOSED_REVIEW,
+OA0734,Lakshmi Traders,Thanjavur,BDM006,Jegan R,Inactive,true,PROPOSED_REVIEW,
+OA0735,Royal Digital,Erode,BDM011,Ilango M,ACTIVE,true,PROPOSED_REVIEW,
+OA0736,Muthu Infotech,Chennai,BDM001,Sundar R,Hold,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0737,Vasanth Agencies,Vellore,BDM005,Dhanush P,ACTIVE,true,PROPOSED_REVIEW,
+OA0738,Selvam Mobiles,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0739,Sangeetha Communications,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0740,New Star Agencies,Coimbatore,BDM008,Sathya N,Hold,true,PROPOSED_REVIEW,
+OA0741,Lakshmi Enterprises,Chennai,BDM001,Sundar R,dormant,true,PROPOSED_REVIEW,
+OA0742,Lakshmi Enterprises,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,
+OA0743,Sri Balaji Traders,Chennai,BDM001,Sundar R,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0744,Jeyam Communications,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,
+OA0745,Thangam Telecom,Tirupur,BDM004,Ashok Kumar,Inactive,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0746,Poorvika Mobiles,Dindigul,BDM007,Mohan Raj,Hold,true,PROPOSED_REVIEW,
+OA0747,Jeyam Communications,Coimbatore,BDM008,Sathya N,active,true,PROPOSED_REVIEW,
+OA0748,Ganesh Electronics,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,
+OA0749,Thangam Digital,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0750,Vasanth Cellpoint,Karur,BDM003,Vetri S,active,true,PROPOSED_REVIEW,
+OA0751,Ganesh Gadgets,Trichy,BDM009,Gowtham S,Hold,true,PROPOSED_REVIEW,
+OA0752,Thangam Electronics,Madurai,BDM002,Prakash M,ACTIVE,true,PROPOSED_REVIEW,
+OA0753,Big C Traders,Vellore,BDM005,Dhanush P,Inactive,true,PROPOSED_REVIEW,
+OA0754,Thangam Enterprises,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0755,Poorvika Traders,Erode,BDM011,Ilango M,active,true,PROPOSED_REVIEW,
+OA0756,Modern Telecom,Dindigul,BDM007,Mohan Raj,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0757,Universal Enterprises,Vellore,BDM005,Dhanush P,Hold,true,PROPOSED_REVIEW,
+OA0758,Prime Mobile,Madurai,BDM002,Prakash M,Dormant,true,PROPOSED_REVIEW,
+OA0759,Ram Infotech,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0760,Sakthi Infotech,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0761,Chennai Silks Gadgets,Karur,BDM003,Vetri S,Inactive,true,PROPOSED_REVIEW,
+OA0762,Sakthi Electronics,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0763,Kumaran Traders,Tirupur,BDM004,Ashok Kumar,Active,true,PROPOSED_REVIEW,
+OA0764,Anandha Infotech,Salem,BDM012,Yuvaraj S,Hold,true,PROPOSED_REVIEW,
+OA0765,Amman Cellpoint,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0766,Vasanth Enterprises,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0767,Royal Communications,Tirunelveli,BDM010,Praveen K,Dormant,true,PROPOSED_REVIEW,
+OA0768,City Telecom,Salem,BDM012,Yuvaraj S,Inactive,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0769,Sangeetha Telecom,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0770,Sri Krishna Agencies,Salem,BDM012,Yuvaraj S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0771,Big C Communications,Coimbatore,BDM008,Sathya N,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0772,Ganesh Cellpoint,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0773,Karpagam Enterprises,Coimbatore,BDM008,Sathya N,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0774,Meenakshi Agencies,Madurai,BDM002,Prakash M,Inactive,true,PROPOSED_REVIEW,
+OA0775,Prime Digital,Dindigul,BDM007,Mohan Raj,ACTIVE,true,PROPOSED_REVIEW,
+OA0776,Sri Krishna Cellpoint,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0777,City Communications,Tirupur,BDM004,Ashok Kumar,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0778,Vasanth Infotech,Erode,BDM011,Ilango M,dormant,true,PROPOSED_REVIEW,
+OA0779,Jeyam Agencies,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
+OA0780,Devi Infotech,Tirupur,BDM004,Ashok Kumar,ACTIVE,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0781,City Gadgets,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0782,City Mobiles,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0783,iStore Telecom,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0784,,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,MISSING_OUTLET_NAME
+OA0785,Prime Traders,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0786,Vasanth Electronics,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0787,Ram Mobiles,Dindigul,BDM007,Mohan Raj,Active,true,PROPOSED_REVIEW,
+OA0788,Chennai Silks Electronics,Coimbatore,BDM008,Sathya N,Inactive,true,PROPOSED_REVIEW,
+OA0789,Modern Cellpoint,Trichy,BDM009,Gowtham S,dormant,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0790,Sangeetha Mobile,Dindigul,BDM007,Mohan Raj,Dormant,true,PROPOSED_REVIEW,
+OA0791,Modern Telecom,Chennai,BDM001,Sundar R,Dormant,true,PROPOSED_REVIEW,
+OA0792,Devi Mobile,Salem,BDM012,Yuvaraj S,Dormant,true,PROPOSED_REVIEW,
+OA0793,Ram Digital,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0794,Muthu Mobiles,Trichy,BDM009,Gowtham S,Dormant,true,PROPOSED_REVIEW,
+OA0795,Sri Krishna Digital,Erode,BDM011,Ilango M,Dormant,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0796,Saravana Electronics,Chennai,BDM001,Sundar R,active,true,PROPOSED_REVIEW,
+OA0797,Amman Gadgets,Erode,BDM011,Ilango M,Active,true,PROPOSED_REVIEW,
+OA0798,Anandha Digital,Tirunelveli,BDM010,Praveen K,active,true,PROPOSED_REVIEW,
+OA0799,Thangam Cellpoint,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0800,MEENAKSHI ENTERPRISES,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0801,SANGEETHA DIGITAL,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0802,Mobile World Mobiles,Coimbatore,BDM008,Sathya N,Active,true,PROPOSED_REVIEW,
+OA0803,Royal Enterprises - Branch,Salem,BDM012,Yuvaraj S,dormant,true,PROPOSED_REVIEW,
+OA0804,Devi Communications,Karur,BDM003,Vetri S,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0805,Mobile World Infotech,Vellore,BDM005,Dhanush P,Dormant,true,PROPOSED_REVIEW,
+OA0806,Modern Communications,Tirunelveli,BDM010,Praveen K,Active,true,PROPOSED_REVIEW,
+OA0807,Muthu Digital - Branch,Coimbatore,BDM008,Sathya N,dormant,true,PROPOSED_REVIEW,
+OA0808,Sakthi Communications - Branch,Salem,BDM012,Yuvaraj S,Active,true,PROPOSED_REVIEW,
+OA0809,Mobile World Cellpoint,Karur,BDM003,Vetri S,Hold,true,PROPOSED_REVIEW,
+OA0810,Amman Cellpoint,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0811,Big C Agencies,Erode,BDM011,Ilango M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0812,Meenakshi Traders - Branch,Madurai,BDM002,Prakash M,,true,PROPOSED_REVIEW,MISSING_STATUS
+OA0813,Sakthi Electronics - Branch,Karur,BDM003,Vetri S,Active,true,PROPOSED_REVIEW,
+OA0814,Poorvika Traders,Tirunelveli,BDM010,Praveen K,Hold,true,PROPOSED_REVIEW,MISSING_COORDINATES
+OA0815,BIG C INFOTECH,Chennai,BDM001,Sundar R,Inactive,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0816,MUTHU AGENCIES,Vellore,BDM005,Dhanush P,Active,true,PROPOSED_REVIEW,MISSING_PHONE
+OA0817,ISTORE TELECOM,Dindigul,BDM007,Mohan Raj,Inactive,true,PROPOSED_REVIEW,
+OA0818,Selvam Agencies,Madurai,BDM002,Prakash M,Active,true,PROPOSED_REVIEW,
+OA0819,RAM COMMUNICATIONS,Chennai,BDM001,Sundar R,Active,true,PROPOSED_REVIEW,
+OA0820,Amman Agencies,Karur,BDM003,Vetri S,ACTIVE,true,PROPOSED_REVIEW,
